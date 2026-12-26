@@ -1,5 +1,5 @@
 // Still Your Emergency Contact — entry for u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad.
-// The unsent text dresses lingering care up as pure logistics.
+// The unsent text dresses lingering care up as mere logistics.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
